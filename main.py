@@ -1,4 +1,6 @@
 # Personal-Expense-Tracker-Project 
+
+
 import sqlite3
 import csv
 from datetime import datetime, timedelta
@@ -22,7 +24,6 @@ except Exception:
     REPORTLAB_AVAILABLE = False
 
 #  BACKEND: DATABASE LAYER
-
 
 class ExpenseTrackerDB:
     """
@@ -160,8 +161,8 @@ class ExpenseTrackerGUI:
         self.root.geometry("1200x700")
 
         self.db = ExpenseTrackerDB()
-        self.editing_id = None      # will store the ID when editing a record
-        self.dark_mode = False      # theme flag
+        self.editing_id = None      
+        self.dark_mode = False      
 
         # Color themes
         self.light_colors = {
